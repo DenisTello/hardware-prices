@@ -1,1 +1,14 @@
 @import "tailwindcss";
+
+@theme {
+    --color-brand: #0096D6;
+    --color-text-main: #333333;
+    --color-bg-page: #E6E6E6;
+    --color-bg-element: #F0F0F0;
+    --color-price: #30AA18;
+    --color-bg-photo: #DDDDDD;
+}
+
+body {
+    background-color: var(--color-bg-page);
+}
