@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import 'leaflet/dist/leaflet.css';
 
 @theme {
     --color-brand: #0096D6;
@@ -11,4 +12,5 @@
 
 body {
     background-color: var(--color-bg-page);
+    font-family: 'Inter', sans-serif;
 }
